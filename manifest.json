@@ -1,9 +1,9 @@
 {
   "name": "DLC OneFlow",
   "short_name": "OneFlow",
-  "id": "./",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/dlc-oneflow/",
+  "start_url": "/dlc-oneflow/",
+  "scope": "/dlc-oneflow/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#181123",
