@@ -1,0 +1,25 @@
+{
+  "name": "DLC OneFlow",
+  "short_name": "OneFlow",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#181123",
+  "theme_color": "#181123",
+  "icons": [
+    {
+      "src": "oneflow-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "oneflow-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
